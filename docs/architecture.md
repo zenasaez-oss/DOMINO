@@ -102,4 +102,4 @@ played by the Stranger, who takes the bot's own name.
 | Workflow | When | What |
 |---|---|---|
 | `.github/workflows/tests.yml` | every pull request, and every push to `main` | runs every test, including the checks every bot must pass |
-| `.github/workflows/pages.yml` | every push to `main` | runs the tests, plays the [ranking tournament](tournament.md), then publishes the website with the ranking |
+| `.github/workflows/pages.yml` | every push to `main`, and every day | runs the tests, plays the [ranking tournament](tournament.md), then publishes the website with the ranking |

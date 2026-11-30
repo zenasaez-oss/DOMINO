@@ -125,7 +125,7 @@ python -m unittest discover -s tests -t .         # run the tests
   (easy = heaviest tile, medium = the scoring bot, hard = the Monte Carlo bot, superhard = the
   expert bot); any other bot is played by the Stranger, under the bot's own name.
 - **Torneo**: every bot you pick against every other, played in your browser.
-- **Ranking**: the official ranking, played on GitHub on every push to `main` with the 5-second
+- **Ranking**: the official ranking, played on GitHub every day and on every push to `main` with the 5-second
   time limit (`tools/tournament.py`), with head-to-head results.
 - **Información**: the rules, every bot with its authors and description, and how to write yours.
 
@@ -136,7 +136,7 @@ registry says who the bots are. See the
 It is a static page:
 [Pyodide](https://pyodide.org) runs the real `domino/` engine inside the browser,
 so there is no server and nothing to install. GitHub Pages publishes it on every
-push to `main` (`.github/workflows/pages.yml`), together with the ranking.
+push to `main` and once a day (`.github/workflows/pages.yml`), together with the ranking.
 
 Try it on your computer, from the project folder:
 

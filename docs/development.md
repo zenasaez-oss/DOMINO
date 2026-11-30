@@ -34,7 +34,7 @@ python -m unittest tests.test_all_bots -v        # only the checks every bot mus
 | Workflow | When | What |
 |---|---|---|
 | `.github/workflows/tests.yml` | every pull request, every push to `main` | all tests, on Python 3.12 and 3.13 |
-| `.github/workflows/pages.yml` | every push to `main` | tests, the [ranking tournament](tournament.md), then publishes the website and the ranking on GitHub Pages |
+| `.github/workflows/pages.yml` | every push to `main`, and every day | tests, the [ranking tournament](tournament.md), then publishes the website and the ranking on GitHub Pages |
 
 The documentation is built by Read the Docs (`.readthedocs.yaml`) on every push to `main`.
 
