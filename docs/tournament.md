@@ -43,14 +43,17 @@ Bots are ranked by **win rate**, then by **points** to break ties. The ranking a
 
 ## The published ranking
 
-On every push to `main`, the [publishing workflow](development.md#automation) runs
+Every day (at 04:00 UTC) and on every push to `main`, the
+[publishing workflow](development.md#automation) runs
 
 ```bash
-python -m tools.tournament --games 50 --jobs 4 --out _site/web/ranking.json
+python -m tools.tournament --games 50 --jobs 4 --seed $(date -u +%Y%m%d) --out _site/web/ranking.json
 ```
 
 which plays 50 games per pair, each in a worker process, **with the platform's time limit of
-5 seconds per move**, and publishes the result with the website. The Ranking page reads that
+5 seconds per move**, and publishes the result with the website. The seed is the day's date
+(e.g. `20261130`): every day brings new deals, so the ranking doesn't rest on one set of
+hands, and the seed saved in the file replays any day's tournament exactly. The Ranking page reads that
 file. Bots that fail to load are left out and listed under "problems".
 
 To see it on your computer:
